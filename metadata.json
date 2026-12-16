@@ -1,0 +1,6 @@
+{
+  "name": "ADB Manager",
+  "description": "Native Android ADB Manager over Wi-Fi/LAN for device pairing, app management, uninstalling packages, and installing APKs directly from your phone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

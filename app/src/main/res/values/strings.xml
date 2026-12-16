@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">ADB Manager</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Tổng quan</string>
+    <string name="nav_connect">Kết nối</string>
+    <string name="nav_apps">Ứng dụng</string>
+    <string name="nav_install">Cài APK</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">ADB Manager</string>
+    <string name="dashboard_subtitle">Quản lý thiết bị Android qua Wi-Fi/LAN</string>
+    <string name="status_connected">Đã kết nối</string>
+    <string name="status_connecting">Đang kết nối…</string>
+    <string name="status_awaiting_auth">Chờ xác nhận RSA trên thiết bị đích…</string>
+    <string name="status_disconnected">Chưa kết nối</string>
+    <string name="status_error">Lỗi kết nối</string>
+    <string name="dashboard_installed_apps">Ứng dụng đã cài</string>
+    <string name="dashboard_user_apps">Người dùng</string>
+    <string name="dashboard_system_apps">Hệ thống</string>
+    <string name="dashboard_quick_actions">Thao tác nhanh</string>
+    <string name="action_connect_device">Kết nối thiết bị</string>
+    <string name="action_manage_apps">Quản lý ứng dụng</string>
+    <string name="action_install_apk">Cài đặt APK</string>
+    <string name="action_disconnect">Ngắt kết nối</string>
+    <string name="dashboard_no_device_tip">Bật Wireless Debugging hoặc ADB TCP/IP trên thiết bị Android đích cùng mạng Wi-Fi để bắt đầu.</string>
+    <string name="dashboard_target_ip">Địa chỉ thiết bị</string>
+    <string name="dashboard_android_version">Phiên bản Android</string>
+    <string name="dashboard_recent_activity">Trạng thái ADB</string>
+
+    <!-- Connection Screen -->
+    <string name="connect_title">Kết nối thiết bị</string>
+    <string name="connect_tab_tcp">Kết nối ADB</string>
+    <string name="connect_tab_pair">Ghép đôi Wi-Fi</string>
+    <string name="connect_ip_label">Địa chỉ IP thiết bị</string>
+    <string name="connect_ip_hint">Ví dụ: 192.168.1.100</string>
+    <string name="connect_port_label">Cổng kết nối (Port)</string>
+    <string name="connect_port_hint">5555 hoặc port Wireless Debugging</string>
+    <string name="connect_btn">Kết nối</string>
+    <string name="disconnect_btn">Ngắt kết nối</string>
+    <string name="connect_cancel_btn">Hủy kết nối</string>
+    <string name="pair_port_label">Cổng ghép đôi (Pairing Port)</string>
+    <string name="pair_code_label">Mã ghép đôi 6 chữ số (Pairing Code)</string>
+    <string name="pair_code_hint">Ví dụ: 482910</string>
+    <string name="pair_btn">Ghép đôi thiết bị</string>
+    <string name="pair_guide">Trên thiết bị đích (Android 11+): Cài đặt → Tùy chọn nhà phát triển → Gỡ lỗi không dây → Ghép đôi thiết bị bằng mã ghép đôi.</string>
+    <string name="connect_auth_hint">Nếu thiết bị đích hiển thị hộp thoại "Cho phép gỡ lỗi USB?", hãy nhấn Cho phép trên thiết bị đó.</string>
+    <string name="connect_history_title">Thiết bị đã kết nối trước đó</string>
+    <string name="connect_history_empty">Chưa có lịch sử kết nối nào.</string>
+    <string name="connect_delete_history_cd">Xóa thiết bị khỏi lịch sử</string>
+    <string name="connect_success_go_apps">Đã kết nối! Mở danh sách ứng dụng</string>
+
+    <!-- App Manager Screen -->
+    <string name="apps_title">Quản lý ứng dụng</string>
+    <string name="apps_search_hint">Tìm theo tên hoặc package name…</string>
+    <string name="apps_filter_all">Tất cả</string>
+    <string name="apps_filter_user">Người dùng</string>
+    <string name="apps_filter_system">Hệ thống</string>
+    <string name="apps_sort_cd">Đổi thứ tự sắp xếp</string>
+    <string name="apps_refresh_cd">Làm mới danh sách ứng dụng</string>
+    <string name="apps_empty_not_connected">Chưa kết nối thiết bị đích. Vui lòng kết nối ADB trước khi xem danh sách ứng dụng.</string>
+    <string name="apps_empty_no_results">Không tìm thấy ứng dụng phù hợp với bộ lọc hiện tại.</string>
+    <string name="apps_loading">Đang truy xuất danh sách package từ thiết bị đích…</string>
+    <string name="apps_retry">Thử lại</string>
+
+    <!-- App Details Screen -->
+    <string name="app_details_title">Chi tiết ứng dụng</string>
+    <string name="app_details_package">Package Name</string>
+    <string name="app_details_version_name">Version Name</string>
+    <string name="app_details_version_code">Version Code</string>
+    <string name="app_details_apk_path">Đường dẫn APK</string>
+    <string name="app_details_size">Dung lượng APK</string>
+    <string name="app_details_type">Loại ứng dụng</string>
+    <string name="app_details_sdk">SDK mục tiêu / tối thiểu</string>
+    <string name="app_details_installer">Nguồn cài đặt</string>
+    <string name="app_details_uninstall">Gỡ cài đặt</string>
+    <string name="app_details_uninstall_system">Gỡ cho người dùng hiện tại (User 0)</string>
+    <string name="app_details_view_package_info">Xem thông tin Package</string>
+    <string name="app_details_raw_info_title">Thông tin dumpsys package</string>
+    <string name="app_details_system_warning">Đây là ứng dụng hệ thống. Theo quyền ADB chuẩn (shell), chỉ có thể gỡ khỏi người dùng hiện tại (--user 0) và một số ứng dụng lõi có thể bị hệ thống từ chối.</string>
+    <string name="uninstall_confirm_title">Xác nhận gỡ cài đặt</string>
+    <string name="uninstall_confirm_message">Bạn có chắc chắn muốn gỡ cài đặt ứng dụng sau khỏi thiết bị đích không?</string>
+    <string name="uninstall_in_progress">Đang gửi lệnh gỡ cài đặt qua ADB…</string>
+    <string name="action_confirm">Xác nhận gỡ</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_back_cd">Quay lại</string>
+
+    <!-- Install APK Screen -->
+    <string name="install_title">Cài đặt APK</string>
+    <string name="install_pick_apk">Chọn file APK từ thiết bị</string>
+    <string name="install_change_apk">Chọn file APK khác</string>
+    <string name="install_start_btn">Xác nhận và Cài đặt</string>
+    <string name="install_cancel_btn">Hủy tiến trình</string>
+    <string name="install_file_name">Tên tệp</string>
+    <string name="install_file_size">Dung lượng</string>
+    <string name="install_file_status">Kiểm tra định dạng</string>
+    <string name="install_valid_apk">Tệp APK hợp lệ (ZIP/AndroidManifest)</string>
+    <string name="install_not_connected_notice">Cần kết nối với thiết bị Android đích trước khi truyền và cài đặt APK.</string>
+    <string name="install_saf_note">Sử dụng Android Storage Access Framework (không yêu cầu quyền truy cập toàn bộ bộ nhớ). File APK được truyền trực tiếp theo luồng qua ADB.</string>
+    <string name="install_confirm_title">Xác nhận cài đặt APK</string>
+    <string name="install_confirm_body">Truyền và cài đặt tệp APK này lên thiết bị đích qua ADB?</string>
+    <string name="install_stage_validating">Đang kiểm tra tệp APK…</string>
+    <string name="install_stage_preparing">Đang chuẩn bị phiên cài đặt ADB…</string>
+    <string name="install_stage_transferring">Đang truyền dữ liệu APK qua mạng…</string>
+    <string name="install_stage_installing">Đang cài đặt trên thiết bị đích…</string>
+    <string name="install_success_title">Cài đặt thành công</string>
+    <string name="install_failure_title">Cài đặt thất bại</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_appearance">Giao diện</string>
+    <string name="settings_theme_system">Theo hệ thống</string>
+    <string name="settings_theme_dark">Chế độ tối (Dark)</string>
+    <string name="settings_theme_light">Chế độ sáng (Light)</string>
+    <string name="settings_connection">Kết nối &amp; Bảo mật</string>
+    <string name="settings_auto_reconnect">Tự động kết nối lại</string>
+    <string name="settings_auto_reconnect_desc">Tự thử kết nối lại thiết bị gần nhất khi mở ứng dụng hoặc mất mạng ngắn</string>
+    <string name="settings_save_history">Lưu lịch sử thiết bị</string>
+    <string name="settings_save_history_desc">Lưu địa chỉ IP và cổng các thiết bị đã kết nối thành công</string>
+    <string name="settings_clear_data">Xóa dữ liệu kết nối</string>
+    <string name="settings_clear_data_desc">Xóa toàn bộ lịch sử thiết bị đã lưu trong DataStore</string>
+    <string name="settings_clear_confirm_title">Xóa dữ liệu kết nối?</string>
+    <string name="settings_clear_confirm_msg">Toàn bộ danh sách IP/Port đã lưu sẽ bị xóa. Khóa xác thực RSA nội bộ vẫn được bảo toàn an toàn.</string>
+    <string name="settings_about">Thông tin ứng dụng</string>
+    <string name="settings_version">Phiên bản</string>
+    <string name="settings_rsa_fingerprint">Khóa xác thực ADB RSA</string>
+    <string name="settings_rsa_secure_note">Khóa riêng tư RSA-2048 được lưu cục bộ riêng tư trong vùng nhớ nội bộ ứng dụng, không xuất ra bộ nhớ ngoài.</string>
+</resources>
